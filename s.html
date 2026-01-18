@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html class="dark" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>AI/ML Engineer Portfolio</title>
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#00d4ff",
+                        "background-light": "#f5f5ff",
+                        "background-dark": "#0a0a0a",
+                        "surface-dark": "#171717",
+                        "border-dark": "#262626",
+                    },
+                    fontFamily: {
+                        "display": ["Space Grotesk", "sans-serif"]
+                    },
+                    borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" },
+                    backgroundImage: {
+                        'grid-pattern': "linear-gradient(to right, #262626 1px, transparent 1px), linear-gradient(to bottom, #262626 1px, transparent 1px)",
+                    }
+                },
+            },
+        }
+    </script>
+    <style>
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: #0a0a0a;
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: #262626;
+            border-radius: 4px;
+        }
+
+        ::-webkit-scrollbar-thumb:hover {
+            background: #00d4ff;
+        }
+
+        .code-syntax-def {
+            color: #ff79c6;
+        }
+
+        .code-syntax-func {
+            color: #8be9fd;
+        }
+
+        .code-syntax-str {
+            color: #f1fa8c;
+        }
+
+        .code-syntax-comment {
+            color: #6272a4;
+        }
+
+        .code-syntax-keyword {
+            color: #ff79c6;
+        }
+
+        .bg-grid {
+            background-size: 40px 40px;
+            mask-image: linear-gradient(to bottom, transparent, 10%, black, 90%, transparent);
+            -webkit-mask-image: linear-gradient(to bottom, transparent, 10%, black, 90%, transparent);
+        }
+    </style>
+</head>
+
+<body
+    class="bg-background-light dark:bg-background-dark font-display text-gray-900 dark:text-gray-100 overflow-x-hidden min-h-screen flex flex-col">
+    <nav class="sticky top-0 z-50 w-full border-b border-border-dark bg-background-dark/80 backdrop-blur-md">
+        <div class="px-6 md:px-12 flex items-center justify-between h-20 max-w-[1400px] mx-auto">
+            <div class="flex items-center gap-3">
+                <div
+                    class="flex items-center justify-center size-10 rounded bg-primary/10 text-primary border border-primary/20">
+                    <span class="material-symbols-outlined text-2xl">terminal</span>
+                </div>
+                <div class="flex flex-col">
+                    <span class="text-white text-lg font-bold tracking-tight leading-none">ALEX CHEN</span>
+                    <span class="text-gray-400 text-xs font-mono tracking-widest mt-1">AI_ENGINEER // V.2.0</span>
+                </div>
+            </div>
+            <div class="hidden md:flex items-center gap-8">
+                <a class="text-sm font-medium text-gray-300 hover:text-primary transition-colors duration-200"
+                    href="#">PROJECTS</a>
+                <a class="text-sm font-medium text-gray-300 hover:text-primary transition-colors duration-200"
+                    href="#">RESEARCH</a>
+                <a class="text-sm font-medium text-gray-300 hover:text-primary transition-colors duration-200"
+                    href="#">RESUME</a>
+                <a class="flex items-center gap-2 px-5 py-2 rounded bg-primary text-background-dark font-bold text-sm hover:bg-white transition-colors duration-200"
+                    href="#">
+                    <span class="material-symbols-outlined text-sm">mail</span>
+                    <span>CONTACT</span>
+                </a>
+            </div>
+            <button class="md:hidden text-white">
+                <span class="material-symbols-outlined">menu</span>
+            </button>
+        </div>
+    </nav>
+    <header class="relative w-full py-20 md:py-32 px-6 md:px-12 overflow-hidden border-b border-border-dark">
+        <div class="absolute inset-0 bg-grid-pattern opacity-[0.07] bg-grid pointer-events-none"></div>
+        <div
+            class="absolute inset-0 bg-gradient-to-b from-transparent via-background-dark/50 to-background-dark pointer-events-none">
+        </div>
+        <div
+            class="absolute top-0 right-0 w-[500px] h-[500px] bg-primary/5 rounded-full blur-[120px] pointer-events-none">
+        </div>
+        <div class="relative max-w-[1400px] mx-auto grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+            <div class="flex flex-col gap-6 items-start z-10">
+                <div
+                    class="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-primary/30 bg-primary/10 text-primary text-xs font-mono font-medium tracking-wide">
+                    <span class="w-2 h-2 rounded-full bg-primary animate-pulse"></span>
+                    SYSTEM ONLINE
+                </div>
+                <h1 class="text-5xl md:text-7xl font-bold tracking-tighter leading-[1.1] text-white">
+                    Architecting <br />
+                    <span
+                        class="text-transparent bg-clip-text bg-gradient-to-r from-white via-gray-400 to-gray-600">Intelligence.</span>
+                </h1>
+                <p class="text-lg text-gray-400 max-w-xl leading-relaxed">
+                    I build scalable ML systems and predictive models for complex environments. Specializing in NLP,
+                    Cloud Infrastructure, and Data Engineering pipelines that turn chaos into clarity.
+                </p>
+                <div class="flex flex-wrap gap-4 mt-2">
+                    <button
+                        class="flex items-center gap-2 px-6 py-3 rounded bg-surface-dark border border-gray-700 hover:border-primary text-white font-bold transition-all group">
+                        <span>View Projects</span>
+                        <span
+                            class="material-symbols-outlined text-primary group-hover:translate-x-1 transition-transform">arrow_forward</span>
+                    </button>
+                    <button
+                        class="flex items-center gap-2 px-6 py-3 rounded border border-transparent text-gray-400 hover:text-white font-medium transition-colors">
+                        <span class="material-symbols-outlined">download</span>
+                        <span>Download CV</span>
+                    </button>
+                </div>
+            </div>
+            <div class="relative w-full max-w-lg mx-auto lg:ml-auto lg:mr-0 z-10">
+                <div
+                    class="rounded-lg bg-[#1e1e1e] border border-gray-800 shadow-2xl overflow-hidden font-mono text-sm leading-6">
+                    <div class="flex items-center justify-between px-4 py-2 bg-[#252526] border-b border-black">
+                        <div class="flex items-center gap-2">
+                            <div class="size-3 rounded-full bg-[#ff5f56]"></div>
+                            <div class="size-3 rounded-full bg-[#ffbd2e]"></div>
+                            <div class="size-3 rounded-full bg-[#27c93f]"></div>
+                        </div>
+                        <div class="text-gray-500 text-xs">model_pipeline.py</div>
+                        <div class="w-10"></div>
+                    </div>
+                    <div class="p-6 text-gray-300 overflow-x-auto">
+                        <div class="flex gap-4">
+                            <div class="flex flex-col text-gray-600 select-none text-right min-w-[20px]">
+                                <span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span><span>10</span>
+                            </div>
+                            <div class="flex flex-col whitespace-pre">
+                                <span class="code-syntax-keyword">import</span> torch
+                                <span class="code-syntax-keyword">import</span> torch.nn <span
+                                    class="code-syntax-keyword">as</span> nn
+                                <span class="code-syntax-def">class</span> <span
+                                    class="code-syntax-func">NeuralArchitect</span>(nn.Module):
+                                <span class="code-syntax-def">def</span> <span
+                                    class="code-syntax-func">__init__</span>(self, input_dim):
+                                super(NeuralArchitect, self).__init__()
+                                self.layer1 = nn.Linear(input_dim, <span class="code-syntax-str">512</span>)
+                                <span class="code-syntax-comment"># Optimized for low-latency inference</span>
+                                self.activation = nn.ReLU()
+                                <span class="code-syntax-def">def</span> <span
+                                    class="code-syntax-func">forward</span>(self, x):
+                                <span class="code-syntax-keyword">return</span> self.activation(self.layer1(x))
+                            </div>
+                        </div>
+                    </div>
+                    <div class="flex items-center gap-4 px-3 py-1 bg-[#007acc] text-white text-[10px]">
+                        <span class="flex items-center gap-1"><span
+                                class="material-symbols-outlined text-[10px]">account_tree</span> main</span>
+                        <span>Python 3.9</span>
+                        <span class="ml-auto">Ln 11, Col 42</span>
+                    </div>
+                </div>
+                <div class="absolute -bottom-6 -left-6 bg-surface-dark border border-gray-700 p-4 rounded-lg shadow-xl flex items-center gap-3 animate-bounce"
+                    style="animation-duration: 3s;">
+                    <div
+                        class="size-10 rounded bg-green-900/30 flex items-center justify-center border border-green-500/30">
+                        <span class="material-symbols-outlined text-green-400">check_circle</span>
+                    </div>
+                    <div>
+                        <div class="text-xs text-gray-400 uppercase tracking-wider font-bold">Model Status</div>
+                        <div class="text-sm font-bold text-white">Converged (98.4%)</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+    <main class="flex-grow w-full max-w-[1400px] mx-auto px-6 md:px-12 py-16 md:py-24">
+        <div class="flex items-end justify-between mb-12 border-b border-border-dark pb-4">
+            <div>
+                <h2 class="text-3xl font-bold text-white tracking-tight flex items-center gap-3">
+                    <span class="material-symbols-outlined text-primary">deployed_code</span>
+                    Selected Projects
+                </h2>
+            </div>
+            <a class="hidden md:flex items-center gap-1 text-sm text-primary hover:text-white transition-colors"
+                href="#">
+                View Github
+                <span class="material-symbols-outlined text-sm">open_in_new</span>
+            </a>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-32">
+            <article
+                class="group relative rounded-lg bg-surface-dark border border-border-dark overflow-hidden hover:border-primary/50 transition-all duration-300 hover:shadow-[0_0_20px_rgba(0,212,255,0.05)] hover:-translate-y-1">
+                <div class="w-full h-56 bg-black relative overflow-hidden">
+                    <div class="absolute inset-0 bg-cover bg-center opacity-80 group-hover:scale-105 transition-transform duration-500"
+                        data-alt="Abstract visualization of sound waves and neural connections in blue and purple"
+                        style='background-image: linear-gradient(to bottom, rgba(0,0,0,0.2), rgba(23,23,23,1)), url("https://lh3.googleusercontent.com/aida-public/AB6AXuBWQgVj7vbvkeS5AWyqBBOsWNC9oEOnPMZts5Q8w8I4Ola2PA0iXxisdoTKWhGRDSqQh8Mjk4vRidz9GQ6h5yHKuY7nqZE700ezpjw7OSx_9bUsJvq89hzuXMOBC5AWhG7yVKeN6LLyRy1atvIkhi4AWrOQFVzJTar9CCDyblQsb9lljULpUWP2Ydm-l9_Hj3OJfdevNDUuOWGlYKibQM01XwAdvXYsQKPAjlm918RuQXpZYCnVeqbGJJGPyqDDZUhOVsA6ewHRaF0");'>
+                    </div>
+                    <div
+                        class="absolute top-4 right-4 bg-black/80 backdrop-blur px-2 py-1 rounded border border-gray-800 text-xs font-mono text-primary">
+                        NLP / AUDIO
+                    </div>
+                </div>
+                <div class="p-6 flex flex-col gap-4">
+                    <div>
+                        <h3 class="text-xl font-bold text-white mb-2 group-hover:text-primary transition-colors">Voice
+                            Agent Systems</h3>
+                        <p class="text-gray-400 text-sm leading-relaxed">
+                            A real-time conversational AI system designed for high-throughput customer support.
+                            Implements a custom RAG pipeline for context awareness and utilizes low-latency audio
+                            processing for sub-500ms response times.
+                        </p>
+                    </div>
+                    <div class="flex flex-wrap gap-2 mt-auto">
+                        <span
+                            class="px-2 py-1 text-xs font-mono rounded border border-gray-700 text-gray-300 bg-black/40">Python</span>
+                        <span
+                            class="px-2 py-1 text-xs font-mono rounded border border-gray-700 text-gray-300 bg-black/40">OpenAI
+                            API</span>
+                        <span
+                            class="px-2 py-1 text-xs font-mono rounded border border-gray-700 text-gray-300 bg-black/40">FastAPI</span>
+                        <span
+                            class="px-2 py-1 text-xs font-mono rounded border border-gray-700 text-gray-300 bg-black/40">Redis</span>
+                    </div>
+                    <div class="pt-4 mt-2 border-t border-border-dark">
+                        <a class="inline-flex items-center gap-2 text-sm font-bold text-white hover:text-primary transition-colors"
+                            href="#">
+                            <span class="material-symbols-outlined text-base">terminal</span>
+                            <span>&gt; view_source</span>
+                        </a>
+                    </div>
+                </div>
+            </article>
+            <article
+                class="group relative rounded-lg bg-surface-dark border border-border-dark overflow-hidden hover:border-primary/50 transition-all duration-300 hover:shadow-[0_0_20px_rgba(0,212,255,0.05)] hover:-translate-y-1">
+                <div class="w-full h-56 bg-black relative overflow-hidden">
+                    <div class="absolute inset-0 bg-cover bg-center opacity-80 group-hover:scale-105 transition-transform duration-500"
+                        data-alt="Digital representation of cloud server infrastructure and data flow metrics"
+                        style='background-image: linear-gradient(to bottom, rgba(0,0,0,0.2), rgba(23,23,23,1)), url("https://lh3.googleusercontent.com/aida-public/AB6AXuA3l0B8b4U7NaD-jZyrV5mRRJWaZ5nLjvo4qo0y2mS3X2y-xgqmV2x956JMLqfBLdkYz8OOzyvyc3wfZdtyKEZUSz2prLIiPM2IKvusz70w8iALUDq22mTWjo80YvCZRakNjapHOxWsrfFZ5692ZJFFOJwEeAgtuI3S2pVjF7hP1Sg0tFnd1wDtLCKOpJZw_igOPQ5yVpgYlaUdzDx5wCsSr94nOkRgx9VLH19sWDWnSouwc0dqZ3PVxDh3P_8y2UztvKmDbWkIhR4");'>
+                    </div>
+                    <div
+                        class="absolute top-4 right-4 bg-black/80 backdrop-blur px-2 py-1 rounded border border-gray-800 text-xs font-mono text-primary">
+                        PREDICTIVE ANALYTICS
+                    </div>
+                </div>
+                <div class="p-6 flex flex-col gap-4">
+                    <div>
+                        <h3 class="text-xl font-bold text-white mb-2 group-hover:text-primary transition-colors">Cloud
+                            Failure Prediction</h3>
+                        <p class="text-gray-400 text-sm leading-relaxed">
+                            Predictive maintenance model for AWS infrastructure. Reduces downtime by analyzing logs and
+                            metrics to forecast component failures 48 hours in advance using Random Forest ensembles.
+                        </p>
+                    </div>
+                    <div class="flex flex-wrap gap-2 mt-auto">
+                        <span
+                            class="px-2 py-1 text-xs font-mono rounded border border-gray-700 text-gray-300 bg-black/40">AWS
+                            SageMaker</span>
+                        <span
+                            class="px-2 py-1 text-xs font-mono rounded border border-gray-700 text-gray-300 bg-black/40">Scikit-Learn</span>
+                        <span
+                            class="px-2 py-1 text-xs font-mono rounded border border-gray-700 text-gray-300 bg-black/40">Docker</span>
+                    </div>
+                    <div class="pt-4 mt-2 border-t border-border-dark">
+                        <a class="inline-flex items-center gap-2 text-sm font-bold text-white hover:text-primary transition-colors"
+                            href="#">
+                            <span class="material-symbols-outlined text-base">terminal</span>
+                            <span>&gt; view_source</span>
+                        </a>
+                    </div>
+                </div>
+            </article>
+            <article
+                class="group relative rounded-lg bg-surface-dark border border-border-dark overflow-hidden hover:border-primary/50 transition-all duration-300 hover:shadow-[0_0_20px_rgba(0,212,255,0.05)] hover:-translate-y-1">
+                <div class="w-full h-56 bg-black relative overflow-hidden">
+                    <div class="absolute inset-0 bg-cover bg-center opacity-80 group-hover:scale-105 transition-transform duration-500"
+                        data-alt="Abstract geometric shapes representing computer vision object detection"
+                        style='background-image: linear-gradient(to bottom, rgba(0,0,0,0.2), rgba(23,23,23,1)), url("https://lh3.googleusercontent.com/aida-public/AB6AXuAsISD7mfqTvVENtZPAJd_Zbm8ekz0JHw6pX18ELR9mH8J6nBIITmqT8Qt9T9Fnd9XuQa9k8v6jA_BxR8OauFshjvU8UFopKJFIqjAF4Al26Lk5Ub1IGbVJdR0xfPYUJaa6Qtu1-hlEbnfzub_f7W_wGaoGaO5xPcbNtE7lHGkQ3-5pPT4m4MGz4fn00KiPqh1gg9QPeeasca5XjbBdp-Ii4xbBeZ7J3ItrPz7fziqybHGoWRmWBKgeit8IrsF4mYWIQwT1NFUwxWs");'>
+                    </div>
+                    <div
+                        class="absolute top-4 right-4 bg-black/80 backdrop-blur px-2 py-1 rounded border border-gray-800 text-xs font-mono text-primary">
+                        COMPUTER VISION
+                    </div>
+                </div>
+                <div class="p-6 flex flex-col gap-4">
+                    <div>
+                        <h3 class="text-xl font-bold text-white mb-2 group-hover:text-primary transition-colors">
+                            Industrial Defect Detection</h3>
+                        <p class="text-gray-400 text-sm leading-relaxed">
+                            End-to-end vision pipeline for manufacturing quality control. Uses YOLOv8 for real-time
+                            object detection on edge devices with custom quantization for Jetson Nano.
+                        </p>
+                    </div>
+                    <div class="flex flex-wrap gap-2 mt-auto">
+                        <span
+                            class="px-2 py-1 text-xs font-mono rounded border border-gray-700 text-gray-300 bg-black/40">PyTorch</span>
+                        <span
+                            class="px-2 py-1 text-xs font-mono rounded border border-gray-700 text-gray-300 bg-black/40">YOLOv8</span>
+                        <span
+                            class="px-2 py-1 text-xs font-mono rounded border border-gray-700 text-gray-300 bg-black/40">OpenCV</span>
+                    </div>
+                    <div class="pt-4 mt-2 border-t border-border-dark">
+                        <a class="inline-flex items-center gap-2 text-sm font-bold text-white hover:text-primary transition-colors"
+                            href="#">
+                            <span class="material-symbols-outlined text-base">terminal</span>
+                            <span>&gt; view_source</span>
+                        </a>
+                    </div>
+                </div>
+            </article>
+            <article
+                class="group relative rounded-lg bg-surface-dark border border-dashed border-gray-700 overflow-hidden flex flex-col items-center justify-center p-8 hover:border-primary/50 hover:bg-surface-dark/80 transition-all duration-300 min-h-[400px]">
+                <div
+                    class="size-16 rounded-full bg-background-dark border border-gray-800 flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
+                    <span
+                        class="material-symbols-outlined text-gray-500 group-hover:text-primary transition-colors text-3xl">add</span>
+                </div>
+                <h3 class="text-lg font-bold text-gray-300 mb-2">Project Archive</h3>
+                <p class="text-gray-500 text-sm text-center max-w-xs mb-6">
+                    Explore older experiments, Kaggle competitions, and research papers.
+                </p>
+                <a class="text-sm font-mono text-primary hover:underline underline-offset-4" href="#">cd ./archive</a>
+            </article>
+        </div>
+        <section class="relative">
+            <div class="flex items-end justify-between mb-12 border-b border-border-dark pb-4">
+                <div>
+                    <h2 class="text-3xl font-bold text-white tracking-tight flex items-center gap-3">
+                        <span class="material-symbols-outlined text-primary">history_edu</span>
+                        Experience
+                    </h2>
+                </div>
+            </div>
+            <div class="relative border-l border-border-dark ml-3 md:ml-6 space-y-12 pb-4">
+                <div class="relative pl-8 md:pl-12 group">
+                    <div
+                        class="absolute -left-[5px] top-2 h-2.5 w-2.5 rounded-full bg-border-dark ring-4 ring-background-dark group-hover:bg-primary group-hover:ring-primary/20 transition-all duration-300">
+                    </div>
+                    <div class="flex flex-col sm:flex-row sm:items-center justify-between mb-2">
+                        <h3 class="text-xl font-bold text-white group-hover:text-primary transition-colors">Senior
+                            Machine Learning Engineer</h3>
+                        <span
+                            class="text-xs font-mono text-gray-400 bg-surface-dark px-2 py-1 rounded border border-border-dark mt-1 sm:mt-0">2022
+                            - PRESENT</span>
+                    </div>
+                    <div class="text-sm text-gray-400 font-medium mb-4 flex items-center gap-2">
+                        <span class="material-symbols-outlined text-base">apartment</span>
+                        Nexus AI Solutions
+                    </div>
+                    <ul class="list-none space-y-2 text-gray-400 text-sm leading-relaxed">
+                        <li
+                            class="relative pl-5 before:content-['&gt;'] before:absolute before:left-0 before:text-primary before:font-mono">
+                            Led a team of 5 engineers to develop a proprietary LLM fine-tuning pipeline, reducing
+                            inference costs by 40%.
+                        </li>
+                        <li
+                            class="relative pl-5 before:content-['&gt;'] before:absolute before:left-0 before:text-primary before:font-mono">
+                            Architected a distributed training system on AWS using Kubernetes, scaling to 100+ GPU
+                            nodes.
+                        </li>
+                        <li
+                            class="relative pl-5 before:content-['&gt;'] before:absolute before:left-0 before:text-primary before:font-mono">
+                            Implemented automated MLOps workflows using MLflow and Argo, decreasing model deployment
+                            time from days to hours.
+                        </li>
+                    </ul>
+                </div>
+                <div class="relative pl-8 md:pl-12 group">
+                    <div
+                        class="absolute -left-[5px] top-2 h-2.5 w-2.5 rounded-full bg-border-dark ring-4 ring-background-dark group-hover:bg-primary group-hover:ring-primary/20 transition-all duration-300">
+                    </div>
+                    <div class="flex flex-col sm:flex-row sm:items-center justify-between mb-2">
+                        <h3 class="text-xl font-bold text-white group-hover:text-primary transition-colors">Software
+                            Engineer, Data Platform</h3>
+                        <span
+                            class="text-xs font-mono text-gray-400 bg-surface-dark px-2 py-1 rounded border border-border-dark mt-1 sm:mt-0">2020
+                            - 2022</span>
+                    </div>
+                    <div class="text-sm text-gray-400 font-medium mb-4 flex items-center gap-2">
+                        <span class="material-symbols-outlined text-base">apartment</span>
+                        DataFlow Inc.
+                    </div>
+                    <ul class="list-none space-y-2 text-gray-400 text-sm leading-relaxed">
+                        <li
+                            class="relative pl-5 before:content-['&gt;'] before:absolute before:left-0 before:text-primary before:font-mono">
+                            Built high-throughput ETL pipelines processing 5TB+ of daily log data using Apache Spark and
+                            Kafka.
+                        </li>
+                        <li
+                            class="relative pl-5 before:content-['&gt;'] before:absolute before:left-0 before:text-primary before:font-mono">
+                            Optimized data warehouse queries, improving dashboard load times by 60% for internal
+                            analytics teams.
+                        </li>
+                        <li
+                            class="relative pl-5 before:content-['&gt;'] before:absolute before:left-0 before:text-primary before:font-mono">
+                            Developed a Python-based internal tool for data quality monitoring that caught 95% of schema
+                            anomalies proactively.
+                        </li>
+                    </ul>
+                </div>
+                <div class="relative pl-8 md:pl-12 group">
+                    <div
+                        class="absolute -left-[5px] top-2 h-2.5 w-2.5 rounded-full bg-border-dark ring-4 ring-background-dark group-hover:bg-primary group-hover:ring-primary/20 transition-all duration-300">
+                    </div>
+                    <div class="flex flex-col sm:flex-row sm:items-center justify-between mb-2">
+                        <h3 class="text-xl font-bold text-white group-hover:text-primary transition-colors">Junior AI
+                            Researcher</h3>
+                        <span
+                            class="text-xs font-mono text-gray-400 bg-surface-dark px-2 py-1 rounded border border-border-dark mt-1 sm:mt-0">2018
+                            - 2020</span>
+                    </div>
+                    <div class="text-sm text-gray-400 font-medium mb-4 flex items-center gap-2">
+                        <span class="material-symbols-outlined text-base">school</span>
+                        Tech University Research Lab
+                    </div>
+                    <ul class="list-none space-y-2 text-gray-400 text-sm leading-relaxed">
+                        <li
+                            class="relative pl-5 before:content-['&gt;'] before:absolute before:left-0 before:text-primary before:font-mono">
+                            Conducted research on computer vision algorithms for medical imaging diagnosis, resulting in
+                            2 published papers.
+                        </li>
+                        <li
+                            class="relative pl-5 before:content-['&gt;'] before:absolute before:left-0 before:text-primary before:font-mono">
+                            Collaborated with cross-functional teams to prototype deep learning models for early
+                            detection of diabetic retinopathy.
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="border-t border-border-dark bg-surface-dark/30 mt-auto">
+        <div
+            class="max-w-[1400px] mx-auto px-6 md:px-12 py-12 flex flex-col md:flex-row items-center justify-between gap-6">
+            <div class="flex flex-col gap-2">
+                <span class="text-white font-bold tracking-tight">ALEX CHEN</span>
+                <p class="text-gray-500 text-sm">Building the future, one tensor at a time.</p>
+            </div>
+            <div class="flex items-center gap-8">
+                <a class="text-gray-400 hover:text-primary transition-colors" href="#">
+                    <span class="sr-only">GitHub</span>
+                    GitHub
+                </a>
+                <a class="text-gray-400 hover:text-primary transition-colors" href="#">
+                    LinkedIn
+                </a>
+                <a class="text-gray-400 hover:text-primary transition-colors" href="#">
+                    Twitter
+                </a>
+            </div>
+            <div class="flex items-center gap-2 px-3 py-1.5 rounded-full bg-background-dark border border-border-dark">
+                <div class="relative flex h-2 w-2">
+                    <span
+                        class="animate-ping absolute inline-flex h-full w-full rounded-full bg-green-400 opacity-75"></span>
+                    <span class="relative inline-flex rounded-full h-2 w-2 bg-green-500"></span>
+                </div>
+                <span class="text-xs font-mono text-gray-400">SYSTEM STATUS: ONLINE</span>
+            </div>
+        </div>
+        <div class="w-full border-t border-border-dark py-4 text-center">
+            <p class="text-[10px] text-gray-600 font-mono">© 2024 ALEX CHEN. ALL RIGHTS RESERVED. <span
+                    class="mx-2">|</span> DESIGNED FOR AI</p>
+        </div>
+    </footer>
+
+</body>
+
+</html>
